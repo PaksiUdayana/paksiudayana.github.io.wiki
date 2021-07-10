@@ -14,4 +14,4 @@ untuk menambahkan fleets tambahkan div berikut\
 kode1 = `data-filter` (misal `komurindo`)\
 kode2 = nama file (misal `komurindo1.jpg`)
 
-Terakhir tambahkan file ke `/images`
+Terakhir tambahkan file ke `/images` sesuai dgn kode2
